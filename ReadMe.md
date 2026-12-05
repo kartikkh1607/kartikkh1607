@@ -3,7 +3,7 @@
 B.Tech IT student at KIET (2028) building **GenAI and agentic AI systems** — RAG, tool-using agents with human approval, and the evals to prove they work.
 
 - 🎯 Looking for **GenAI / Applied AI / Agent Engineer internships** (Summer 2027)
-- 🔨 Currently building **LeadForge v2**: moving LeadForge to a durable LangGraph agent (checkpoints, human-in-the-loop, tracing) and measuring how well it resists prompt injection from the web pages it reads
+- 🔨 Currently hardening **LeadForge** against prompt injection from the websites it reads: a 37-attack benchmark took attacks reaching a draft from 65% to 14% ([results](https://github.com/kartikkh1607/LeadForge-AI-/tree/main/bench/injection))
 
 ## Featured projects
 
